@@ -1,0 +1,86 @@
+<section class="page">
+  <h2>{{ taskId ? 'Edit task' : 'Create task' }}</h2>
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>
+      Title
+      <input #titleInput type="text" formControlName="title" />
+    </label>
+    @if (hasError('title', 'required')) {
+      <p class="error">Title is required.</p>
+    }
+    @if (hasError('title', 'minlength')) {
+      <p class="error">Title must be at least 4 characters.</p>
+    }
+    @if (hasError('title', 'titleTaken')) {
+      <p class="error">That title is already used.</p>
+    }
+
+    <label>
+      Description
+      <textarea formControlName="description"></textarea>
+    </label>
+    @if (hasError('description', 'required')) {
+      <p class="error">Description is required.</p>
+    }
+    @if (hasError('description', 'minlength')) {
+      <p class="error">Description must be at least 10 characters.</p>
+    }
+
+    <div class="grid">
+      <label>
+        Status
+        <select formControlName="status">
+          @for (status of statuses; track status) {
+            <option [value]="status">{{ status }}</option>
+          }
+        </select>
+      </label>
+
+      <label>
+        Priority
+        <select formControlName="priority">
+          @for (priority of priorities; track priority) {
+            <option [value]="priority">{{ priority }}</option>
+          }
+        </select>
+      </label>
+    </div>
+
+    <div class="grid">
+      <label>
+        Assignee
+        <input type="text" formControlName="assigneeId" />
+      </label>
+
+      <label>
+        Budget
+        <input type="number" formControlName="budget" />
+      </label>
+    </div>
+
+    <label>
+      Due date
+      <input type="date" formControlName="dueDate" />
+    </label>
+    @if (hasError('dueDate', 'dueDatePast')) {
+      <p class="error">Due date cannot be in the past.</p>
+    }
+
+    <label>
+      Block reason
+      <textarea formControlName="blockReason"></textarea>
+    </label>
+    @if (form.hasError('blockReasonRequired') && form.touched) {
+      <p class="error">Blocked tasks require a reason.</p>
+    }
+
+    <button type="submit" [disabled]="loading || form.invalid">
+      {{ loading ? 'Saving...' : 'Save task' }}
+    </button>
+  </form>
+</section>

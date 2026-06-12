@@ -1,0 +1,6 @@
+<!-- [CONCEPT: Class binding] Applies a visual tone based on parent input. -->
+<article class="stat" [ngClass]="tone">
+  <span>{{ compactLabel | uppercase }}</span>
+  <!-- [CONCEPT: currency pipe] Formats budget as currency when requested. -->
+  <strong>{{ currency ? (value | currency: 'USD') : value }}</strong>
+</article>

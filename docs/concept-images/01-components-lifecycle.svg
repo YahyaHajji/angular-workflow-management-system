@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">1. Components and lifecycle hooks</title><desc id="desc">Infographic memory card for 1. Components and lifecycle hooks in the Angular workflow project.</desc>
+<style>.bg{fill:#090a0f}.panel{fill:#161821;stroke:#303441;stroke-width:2}.card{fill:#202431;stroke:#303441;stroke-width:1.5}.chip{fill:rgba(143,184,255,.11);stroke:#3c4c72;stroke-width:1}.dot{fill:#8fb8ff}.body{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif}.mono{fill:#c9d7ff;font-family:Consolas,monospace}.label{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:800}.title{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:850}.muted,.footer{fill:#a8afbf;font-family:Inter,Segoe UI,Arial,sans-serif}.accent{fill:#8fb8ff}.success{fill:#7bd88f}.warning{fill:#ffd166}</style>
+<rect class="bg" width="1600" height="1000"/><rect class="panel" x="52" y="52" width="1496" height="896" rx="38"/>
+<text class="title" x="100" y="145" font-size="54"><tspan x="100" dy="0">1. Components and lifecycle hooks</tspan></text>
+<text class="muted" x="100" y="205" font-size="33"><tspan x="100" dy="0">Angular creates a UI card, feeds it input, listens to output,</tspan><tspan x="100" dy="42">then calls lifecycle checkpoints as the card changes.</tspan></text>
+<rect class="card" x="100" y="320" width="660" height="405" rx="30"/>
+<text class="label" x="142" y="382" font-size="32"><tspan x="142" dy="0">Where in this project</tspan></text>
+<rect class="chip" x="142" y="420" width="620" height="38" rx="19"/><text class="mono" x="164" y="445" font-size="21"><tspan x="164" dy="0">task-card.component.ts</tspan></text>
+<rect class="chip" x="142" y="470" width="620" height="38" rx="19"/><text class="mono" x="164" y="495" font-size="21"><tspan x="164" dy="0">kanban-board.component.ts</tspan></text>
+<rect class="card" x="840" y="320" width="610" height="405" rx="30"/>
+<text class="label" x="882" y="382" font-size="32"><tspan x="882" dy="0">Remember these ideas</tspan></text>
+<circle class="dot" cx="892" cy="442" r="7"/><text class="body" x="916" y="450" font-size="23"><tspan x="916" dy="0">@Component metadata registers the UI element.</tspan></text>
+<circle class="dot" cx="892" cy="496" r="7"/><text class="body" x="916" y="504" font-size="23"><tspan x="916" dy="0">@Input receives task data from the board.</tspan></text>
+<circle class="dot" cx="892" cy="550" r="7"/><text class="body" x="916" y="558" font-size="23"><tspan x="916" dy="0">@Output emits status changes back upward.</tspan></text>
+<circle class="dot" cx="892" cy="604" r="7"/><text class="body" x="916" y="612" font-size="23"><tspan x="916" dy="0">ngOnInit, ngOnChanges, ngAfterViewInit, and</tspan><tspan x="916" dy="30">ngOnDestroy mark lifecycle moments.</tspan></text>
+
+<rect class="card" x="100" y="775" width="1350" height="110" rx="26"/>
+<text class="footer" x="142" y="827" font-size="27"><tspan x="142" dy="0">Break/debug clue: If ngOnChanges is renamed, priority border styling stops</tspan><tspan x="142" dy="34">updating.</tspan></text>
+<circle class="accent" cx="1375" cy="145" r="34"/><circle class="success" cx="1450" cy="145" r="22"/><circle class="warning" cx="1495" cy="145" r="14"/>
+</svg>

@@ -1,0 +1,54 @@
+<section class="page">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">{{ 'enterprise task workflow' | titlecase }}</p>
+      <h1>Dashboard</h1>
+    </div>
+  </header>
+
+  <app-loading-state [loading]="loading()" [error]="error()" [empty]="tasks().length === 0">
+    <div class="stats">
+      <app-stat-card label="Total" [value]="stats().total" />
+      <app-stat-card label="In progress" [value]="stats().inProgress" tone="warn" />
+      <app-stat-card label="Done" [value]="stats().done" tone="good" />
+      <app-stat-card label="Overdue" [value]="stats().overdue" tone="danger" />
+      <app-stat-card label="Budget" [value]="stats().budget" [currency]="true" />
+    </div>
+
+    @if (featuredTask(); as task) {
+      <section class="task-summary">
+        <div class="task-summary__header">
+          <div>
+            <p class="eyebrow">Featured task</p>
+            <h2>{{ task.title }}</h2>
+          </div>
+          <span>{{ task.status | uppercase }}</span>
+        </div>
+        <p>{{ task.description }}</p>
+        <dl>
+          <div>
+            <dt>Priority</dt>
+            <dd>{{ task.priority | uppercase }}</dd>
+          </div>
+          <div>
+            <dt>Due date</dt>
+            <dd>{{ task.dueDate | date: 'mediumDate' }}</dd>
+          </div>
+          <div>
+            <dt>Budget</dt>
+            <dd>{{ task.budget | currency: 'USD' }}</dd>
+          </div>
+        </dl>
+      </section>
+    }
+
+    <dl class="summary">
+      @for (entry of stats() | keyvalue; track entry.key) {
+        <div>
+          <dt>{{ entry.key | lowercase }}</dt>
+          <dd>{{ entry.value }}</dd>
+        </div>
+      }
+    </dl>
+  </app-loading-state>
+</section>

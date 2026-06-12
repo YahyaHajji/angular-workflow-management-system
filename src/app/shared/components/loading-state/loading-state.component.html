@@ -1,0 +1,8 @@
+<ng-container [ngSwitch]="state">
+  <p *ngSwitchCase="'loading'" class="state">Loading...</p>
+  <p *ngSwitchCase="'error'" class="state error">{{ error }}</p>
+  <p *ngSwitchCase="'empty'" class="state">No records yet.</p>
+  <ng-container *ngSwitchDefault>
+    <ng-content />
+  </ng-container>
+</ng-container>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">2. Data binding</title><desc id="desc">Infographic memory card for 2. Data binding in the Angular workflow project.</desc>
+<style>.bg{fill:#090a0f}.panel{fill:#161821;stroke:#303441;stroke-width:2}.card{fill:#202431;stroke:#303441;stroke-width:1.5}.chip{fill:rgba(143,184,255,.11);stroke:#3c4c72;stroke-width:1}.dot{fill:#8fb8ff}.body{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif}.mono{fill:#c9d7ff;font-family:Consolas,monospace}.label{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:800}.title{fill:#f5f7fb;font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:850}.muted,.footer{fill:#a8afbf;font-family:Inter,Segoe UI,Arial,sans-serif}.accent{fill:#8fb8ff}.success{fill:#7bd88f}.warning{fill:#ffd166}</style>
+<rect class="bg" width="1600" height="1000"/><rect class="panel" x="52" y="52" width="1496" height="896" rx="38"/>
+<text class="title" x="100" y="145" font-size="54"><tspan x="100" dy="0">2. Data binding</tspan></text>
+<text class="muted" x="100" y="205" font-size="33"><tspan x="100" dy="0">The template is a control panel connected to component state:</tspan><tspan x="100" dy="42">text, properties, events, classes, and styles all flow through bindings.</tspan></text>
+<rect class="card" x="100" y="320" width="660" height="405" rx="30"/>
+<text class="label" x="142" y="382" font-size="32"><tspan x="142" dy="0">Where in this project</tspan></text>
+<rect class="chip" x="142" y="420" width="620" height="38" rx="19"/><text class="mono" x="164" y="445" font-size="21"><tspan x="164" dy="0">task-card.component.html</tspan></text>
+<rect class="chip" x="142" y="470" width="620" height="38" rx="19"/><text class="mono" x="164" y="495" font-size="21"><tspan x="164" dy="0">login.component.html</tspan></text>
+<rect class="chip" x="142" y="520" width="620" height="38" rx="19"/><text class="mono" x="164" y="545" font-size="21"><tspan x="164" dy="0">task-form.component.html</tspan></text>
+<rect class="card" x="840" y="320" width="610" height="405" rx="30"/>
+<text class="label" x="882" y="382" font-size="32"><tspan x="882" dy="0">Remember these ideas</tspan></text>
+<circle class="dot" cx="892" cy="442" r="7"/><text class="body" x="916" y="450" font-size="23"><tspan x="916" dy="0">Interpolation prints values such as</tspan><tspan x="916" dy="30">task.title.</tspan></text>
+<circle class="dot" cx="892" cy="526" r="7"/><text class="body" x="916" y="534" font-size="23"><tspan x="916" dy="0">Property binding uses routerLink, ngClass, and</tspan><tspan x="916" dy="30">ngStyle.</tspan></text>
+<circle class="dot" cx="892" cy="610" r="7"/><text class="body" x="916" y="618" font-size="23"><tspan x="916" dy="0">Event binding uses change, ngSubmit, and</tspan><tspan x="916" dy="30">click.</tspan></text>
+<circle class="dot" cx="892" cy="694" r="7"/><text class="body" x="916" y="702" font-size="23"><tspan x="916" dy="0">Class and style binding make cards visually</tspan><tspan x="916" dy="30">reactive.</tspan></text>
+
+<rect class="card" x="100" y="775" width="1350" height="110" rx="26"/>
+<text class="footer" x="142" y="827" font-size="27"><tspan x="142" dy="0">Break/debug clue: Remove the select change event and status changes stop</tspan><tspan x="142" dy="34">working.</tspan></text>
+<circle class="accent" cx="1375" cy="145" r="34"/><circle class="success" cx="1450" cy="145" r="22"/><circle class="warning" cx="1495" cy="145" r="14"/>
+</svg>

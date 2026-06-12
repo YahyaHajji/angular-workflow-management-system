@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Yahya Admin",
+      "email": "admin@example.com",
+      "role": "admin",
+      "password": "admin123"
+    },
+    {
+      "id": "u2",
+      "name": "Mina Manager",
+      "email": "manager@example.com",
+      "role": "manager",
+      "password": "manager123"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Prepare Angular architecture review",
+      "description": "Map each exam concept to a real workflow feature.",
+      "status": "in-progress",
+      "priority": "high",
+      "assigneeId": "u1",
+      "createdAt": "2026-05-20T09:00:00.000Z",
+      "dueDate": "2026-06-03T17:00:00.000Z",
+      "budget": 1200
+    },
+    {
+      "id": "t2",
+      "title": "Build Kanban board",
+      "description": "Render task columns and status transitions.",
+      "status": "blocked",
+      "priority": "medium",
+      "assigneeId": "u2",
+      "createdAt": "2026-05-21T10:00:00.000Z",
+      "dueDate": "2026-06-08T17:00:00.000Z",
+      "budget": 900
+    },
+    {
+      "id": "t3",
+      "title": "Close validation gaps",
+      "description": "Finish form validators and inline error states.",
+      "status": "done",
+      "priority": "urgent",
+      "assigneeId": "u1",
+      "createdAt": "2026-05-18T12:00:00.000Z",
+      "dueDate": "2026-05-25T17:00:00.000Z",
+      "blockReason": "Waiting for rubric clarification",
+      "budget": 650
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "taskId": "t1",
+      "authorId": "u1",
+      "body": "Architecture plan approved.",
+      "createdAt": "2026-05-22T14:00:00.000Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": "a1",
+      "taskId": "t1",
+      "type": "created",
+      "message": "Task created",
+      "createdAt": "2026-05-20T09:00:00.000Z"
+    }
+  ]
+}

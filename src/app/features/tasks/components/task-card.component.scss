@@ -1,0 +1,87 @@
+.task-card {
+  background: rgba(18, 21, 30, 0.92);
+  border: 1px solid var(--border);
+  border-left: 6px solid #94a3b8;
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  display: grid;
+  gap: 11px;
+  padding: 14px;
+}
+
+.task-card:hover {
+  background: rgba(27, 31, 43, 0.96);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.task-card.is-overdue {
+  background: rgba(255, 138, 138, 0.11);
+}
+
+a {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.task-card__header {
+  align-items: start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.delete-button {
+  background: rgba(255, 138, 138, 0.1);
+  border: 1px solid rgba(255, 138, 138, 0.25);
+  border-radius: 999px;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 750;
+  padding: 5px 9px;
+}
+
+.delete-button:hover {
+  background: rgba(255, 138, 138, 0.18);
+  transform: translateY(-1px);
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.meta span {
+  background: rgba(255, 255, 255, 0.065);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  padding: 4px 8px;
+}
+
+small {
+  color: var(--text-soft);
+}
+
+select {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  min-height: 36px;
+  padding: 7px 9px;
+}
+
+select option {
+  background: #f8fafc;
+  color: #111827;
+}

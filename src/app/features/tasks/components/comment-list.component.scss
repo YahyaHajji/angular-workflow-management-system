@@ -1,0 +1,35 @@
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+article {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+small,
+strong {
+  color: var(--text-soft);
+}
+
+.error {
+  color: var(--danger);
+}

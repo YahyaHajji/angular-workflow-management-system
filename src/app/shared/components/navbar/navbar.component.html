@@ -1,0 +1,13 @@
+<nav class="nav">
+  <!-- [CONCEPT: Interpolation] Displays the current application title from the parent shell. -->
+  <a class="brand" routerLink="/dashboard">{{ title }}</a>
+  <div class="links">
+    <!-- [CONCEPT: routerLink] Provides declarative navigation between the fixed user-journey screens. -->
+    <a routerLink="/login" routerLinkActive="active">Login</a>
+    <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+    <a routerLink="/tasks/board" routerLinkActive="active">Board</a>
+    <!-- [CONCEPT: Event binding] Handles a click event for imperative navigation. -->
+    <button *appHasRole="['admin', 'manager']" type="button" (click)="createTask()">New task</button>
+    <button type="button" class="logout" (click)="logout()">Logout</button>
+  </div>
+</nav>

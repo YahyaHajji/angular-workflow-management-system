@@ -1,0 +1,108 @@
+.page {
+  display: grid;
+  gap: 22px;
+  margin: 0 auto;
+  max-width: 1180px;
+}
+
+app-loading-state {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hero {
+  align-items: end;
+  display: flex;
+  justify-content: space-between;
+  min-height: 126px;
+  padding: 10px 2px 0;
+}
+h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1;
+  margin: 0;
+}
+.eyebrow {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 650;
+  margin: 0 0 10px;
+}
+.stats {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+.task-summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 18px;
+  padding: 22px;
+}
+.task-summary__header {
+  align-items: start;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+.task-summary h2 {
+  font-size: 26px;
+  line-height: 1.1;
+  margin: 0;
+}
+.task-summary p {
+  color: var(--text-muted);
+  margin: 0;
+}
+.task-summary span {
+  background: rgba(143, 184, 255, 0.12);
+  border: 1px solid rgba(143, 184, 255, 0.28);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 10px;
+}
+.task-summary dl {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin: 0;
+}
+.task-summary dl div {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  margin: 0;
+  overflow: hidden;
+}
+.summary div {
+  border-right: 1px solid var(--border);
+  padding: 16px;
+}
+.summary div:last-child {
+  border-right: 0;
+}
+dt {
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+dd {
+  font-size: 18px;
+  font-weight: 720;
+  margin: 4px 0 0;
+}

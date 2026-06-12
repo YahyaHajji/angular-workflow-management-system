@@ -1,0 +1,42 @@
+.not-found {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 14px;
+  margin: 56px auto;
+  max-width: 520px;
+  padding: 28px;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin: 0;
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+a,
+button {
+  justify-self: start;
+}
+
+a {
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+button {
+  background: var(--text);
+  border: 0;
+  border-radius: 999px;
+  color: var(--bg);
+  cursor: pointer;
+  font-weight: 760;
+  padding: 10px 16px;
+}

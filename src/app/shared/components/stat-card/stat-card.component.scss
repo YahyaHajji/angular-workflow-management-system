@@ -1,0 +1,54 @@
+.stat {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02)),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 12px;
+  min-height: 128px;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat::after {
+  background: rgba(143, 184, 255, 0.18);
+  border-radius: 999px;
+  content: '';
+  height: 44px;
+  position: absolute;
+  right: -16px;
+  top: -18px;
+  width: 44px;
+}
+
+.stat:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.good {
+  border-color: rgba(123, 216, 143, 0.42);
+}
+
+.warn {
+  border-color: rgba(255, 209, 102, 0.42);
+}
+
+.danger {
+  border-color: rgba(255, 138, 138, 0.45);
+}
+
+span {
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+strong {
+  color: var(--text);
+  font-size: 30px;
+  line-height: 1;
+}

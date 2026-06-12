@@ -1,0 +1,29 @@
+<section class="page">
+  <header>
+    <h2>Kanban board</h2>
+    <button type="button" (click)="resetColumns()">Reset columns</button>
+  </header>
+
+  <app-task-search (queryChange)="search($event)" />
+
+  <app-loading-state [loading]="loading()" [error]="error() || searchError" [empty]="tasks().length === 0">
+    <div class="board">
+      @for (status of statuses; track status) {
+        <app-task-column [title]="status | taskStatusLabel">
+          <ng-container *ngIf="(tasks() | filterByStatus: status).length; else emptyColumn">
+            <app-task-card
+              #projectedCard
+              *ngFor="let task of tasks() | filterByStatus: status"
+              [task]="task"
+              (statusChange)="move($event)"
+              (deleteTask)="deleteTask($event)"
+            />
+          </ng-container>
+          <ng-template #emptyColumn>
+            <p class="empty">No tasks</p>
+          </ng-template>
+        </app-task-column>
+      }
+    </div>
+  </app-loading-state>
+</section>

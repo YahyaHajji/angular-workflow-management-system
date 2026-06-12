@@ -1,0 +1,39 @@
+<article
+  class="task-card"
+  [appHighlightOverdue]="task.dueDate"
+  [ngClass]="task.priority"
+  [ngStyle]="{ borderLeftColor: borderColor }"
+>
+  <div class="task-card__header">
+    <a [routerLink]="['/task', task.id]">{{ task.title }}</a>
+    <button type="button" class="delete-button" aria-label="Delete task" (click)="remove()">Delete</button>
+  </div>
+  <p>{{ task.description }}</p>
+  <div class="meta">
+    <span>{{ task.priority | uppercase }}</span>
+    <span>{{ task.status  | taskStatusLabel }}</span>
+    <span>{{ task.dueDate | date: 'mediumDate' }}</span>
+    <span>{{ task.dueDate | dueDate }}</span>
+  </div>
+
+  <!-- [CONCEPT: @switch] Renders priority-specific text with modern Angular control flow. -->
+  @switch (task.priority) {
+    @case ('urgent') {
+      <small>Immediate attention</small>
+    }
+    @case ('high') {
+      <small>High priority</small>
+    }
+    @default {
+      <small>Standard priority</small>
+    }
+  }
+
+  <select #statusSelect (change)="move(statusSelect.value)">
+    @for (status of statuses; track status) {
+      <option [value]="status" [selected]="status === task.status">
+        {{ status | taskStatusLabel }}
+      </option>
+    }
+  </select>
+</article>

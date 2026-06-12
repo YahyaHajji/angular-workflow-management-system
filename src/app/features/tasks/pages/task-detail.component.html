@@ -1,0 +1,24 @@
+<app-loading-state [loading]="loading" [error]="error" [empty]="!task">
+  @if (task; as item) {
+    <section class="page">
+      <a [routerLink]="['/tasks', item.id, 'edit']">Edit task</a>
+
+      <app-card-shell>
+        <h1 #cardTitle>{{ item.title }}</h1>
+        <p>{{ item.description }}</p>
+        <dl>
+          @for (entry of item | keyvalue; track entry.key) {
+            <div>
+              <dt>{{ entry.key | lowercase }}</dt>
+              <dd>{{ entry.value }}</dd>
+            </div>
+          }
+        </dl>
+        <p>{{ item.priority | uppercase }} due {{ item.dueDate | date: 'fullDate' }}</p>
+        <pre>{{ item | json }}</pre>
+      </app-card-shell>
+
+      <app-comment-list [taskId]="item.id" />
+    </section>
+  }
+</app-loading-state>
