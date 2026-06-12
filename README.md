@@ -16,6 +16,24 @@ An Angular 21 single-page application for managing team tasks through dashboards
 
 The app uses `public/data.json` as a local data source, so no backend server is required. Authentication is intentionally simulated for demonstration purposes.
 
+## Screenshots
+
+### Dashboard
+
+![Workflow dashboard with task statistics and featured task](docs/screenshots/dashboard.png)
+
+### Kanban Board
+
+![Kanban board with task status columns](docs/screenshots/kanban-board.png)
+
+### Task Details
+
+![Task detail view with comments and activity](docs/screenshots/task-detail.png)
+
+### Login
+
+![Workflow management demo login](docs/screenshots/login.png)
+
 ## Requirements
 
 - Node.js 20.19+ or a version supported by Angular 21
